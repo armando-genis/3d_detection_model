@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+3d_detection.egg-info/PKG-INFO
+3d_detection.egg-info/SOURCES.txt
+3d_detection.egg-info/dependency_links.txt
+3d_detection.egg-info/requires.txt
+3d_detection.egg-info/top_level.txt

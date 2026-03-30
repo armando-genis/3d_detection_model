@@ -1,0 +1,13 @@
+# MonoDETR-Gen data and run outputs
+MonoDETR-Gen/data/
+MonoDETR-Gen/outputs/
+segmentation-gen/data/
+/videos/
+/waymo/
+CenterPoint-gen/output/
+CenterPoint-gen/results/
+CenterPoint-gen/work_dirs/
+CenterPoint-gen/data/
+*.safetensors
+segmentation-gen/output/
+segmentation-gen/output_99/

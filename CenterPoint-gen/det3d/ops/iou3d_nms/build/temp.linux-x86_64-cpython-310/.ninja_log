@@ -1,0 +1,5 @@
+# ninja log v7
+1	1812	1774591220552030242	/home/genis/Desktop/3d_detection_model/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-310/src/iou3d_nms_kernel.o	d59eade64b79c272
+0	16079	1774591220550446640	/home/genis/Desktop/3d_detection_model/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-310/src/iou3d_cpu.o	439857c9d428cd84
+1	16109	1774591220551446634	/home/genis/Desktop/3d_detection_model/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-310/src/iou3d_nms.o	c898bc47276c2fa5
+1	16118	1774591220551849840	/home/genis/Desktop/3d_detection_model/CenterPoint/det3d/ops/iou3d_nms/build/temp.linux-x86_64-cpython-310/src/iou3d_nms_api.o	4ebfc4ab0b5ad519
